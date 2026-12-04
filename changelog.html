@@ -118,12 +118,30 @@ Face / Touch シリーズが、ワンタイムパスコード（one time passcod
 <img src="https://cdn.shopify.com/s/files/1/0016/1870/6495/files/oneTimePasscode.svg">
 
 
-<a href="https://testflight.apple.com/join/Rok4GOFD/" target="_blank"><u>iOS app 3.0.156(758)-9d6b257 @TestFlight</u></a>
+<a href="https://testflight.apple.com/join/Rok4GOFD/" target="_blank"><u>iOS app 3.0.161(758)-9d6b257 @TestFlight</u></a>
 <a href="https://github.com/CANDY-HOUSE/SesameSDK_Android_with_DemoApp/releases/latest/download/Sesame_android_release.apk"><u>Android app 3.0.266(956)-8021f5e58 @Github</u></a>
 1.
 上の画像のとおり、Dark Mode に正式対応しました。Thanks to AI。AI がなければ、これに割ける人手は私たちにはまったくありませんでした。
 2.
 余談ですが、iOS app も Android app も、中身はほぼ完全に HTML5 化しました。そのおかげで、いまは毎日数回更新しています。
+
+3.
+iOS / Android 共通：ネットにつながっていない状態でゲストキーを使うと、接続の途中（Waiting gatt）で止まったままになり、ネットが戻っても再接続しない問題を修正しました。署名に失敗したときは一度切断し、通常の再接続に入るようにしました。
+
+4.
+iOS：文言を見直しました。OK / Cancel / Back の4言語の翻訳を補い、権限の説明文の誤字（Bluetooth、QR Code）と、繁体字中国語に混ざっていた簡体字を修正しました。Siri ショートカットで、中国語（簡体字・繁体字）に抜けていた文言も補いました。
+
+5.
+iOS：デバイスを削除するとき、アプリに保存していたデバイス名と権限レベルも一緒に消すようにしました。
+
+6.
+Android：最近使ったアプリから開き直したときなどに、以前の NFC タグや通知の内容がもう一度処理され、施錠・解錠や画面の移動が重複することがある問題を修正しました。
+
+7.
+Android：システムのライト / ダークの切り替えや文字サイズの変更で、画面が作り直されないようにしました。通知チャンネルの名前も各言語で表示されるようにしました（バックグラウンドサービス、通知、お知らせ）。
+
+8.
+開発環境：依存ライブラリを更新しました。iOS（swift-nio 2.105.2→2.105.3、swift-nio-ssl 2.37.7→2.37.8、swift-nio-extras 1.35.3→1.35.4、swift-asn1 1.7.5→1.7.6、swift-collections 1.7.6→1.7.7、swift-configuration 1.5.0→1.5.2）、Android（Gradle 9.9.2→9.9.3）。
 
 
 </code></pre>
